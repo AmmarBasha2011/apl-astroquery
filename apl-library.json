@@ -1,0 +1,18 @@
+{
+  "name": "astroquery",
+  "version": "1.0.0",
+  "title": "مكتبة astroquery للغة APL",
+  "description": "قواعد البيانات الفلكية. كلمات عربية للغة APL تلف حزمة astroquery.",
+  "entry": "astroquery_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "astroquery"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "astroquery"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-astroquery"
+}
